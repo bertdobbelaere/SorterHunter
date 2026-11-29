@@ -35,11 +35,15 @@ n  | S(n) previous upper bound | S(n) new upper bound
 46 | 334 (^) | 332
 47 | 343 (^) | 340
 48 | 349 (^) | 346
-49 | 364 (^) | 365
+49 | 365 (^) | 364
+50 | 376 (^) | 375
 53 | 411 (^) | 410
 54 | 422 (^) | 421
-55 | 433 (^) | 432
+55 | 433 (^) | 431
 56 | 439 (^) | 438
+57 | 454 (^) | 453
+58 | 465 (^) | 464
+61 | 497 (^) | 496
 
 (*) Ref: "Using Symmetry and Evolutionary Search to Minimize Sorting Networks", Valsalam&Miikkulainen, 2013.  
 ($) Compared to smallest Batcher odd-even merge network  
@@ -57,7 +61,7 @@ The following lists of networks have been compiled for your convenience:
 * the [extended list of sorting networks](https://bertdobbelaere.github.io/sorting_networks_extended.html) is a similar, larger table for up to 64 inputs.
 * sorting networks of smallest known size optimized for [average swap count](https://bertdobbelaere.github.io/sorting_networks_avgswaps.html) that may give a performance boost on some target architectures.
 * sorting networks of smallest known size optimized for [worst case swap count](https://bertdobbelaere.github.io/sorting_networks_maxswaps.html) regardless of the input.
-* a [list of median selection networks](https://bertdobbelaere.github.io/median_networks.html) that were optimized using SorterHunter.
+* a [list of median selection networks](https://bertdobbelaere.github.io/median_networks.html) with depth/size trade-off.
 
 
 ## The program
